@@ -26,7 +26,9 @@ export function UpdatesFeed({ limit }: { limit?: number } = {}) {
     return () => controller.abort();
   }, []);
 
-  const updates = [...published, ...projectUpdates];
+  const updates = [...published, ...projectUpdates].sort(
+    (first, second) => Date.parse(second.date) - Date.parse(first.date),
+  );
   const visibleUpdates = isPreview ? updates.slice(0, limit) : updates;
 
   return (

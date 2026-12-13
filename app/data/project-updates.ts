@@ -8,12 +8,41 @@ type ProjectUpdate = {
   paragraphs: string[];
 };
 
+// December 13 entries are editorial recaps of previously confirmed progress.
+// Replace these temporary recaps when newer team reports are available.
+// Completion dates remain in the original October entries below.
 // Curated from Plane activity for October 18–31, 2026.
 // Subsystem analysis completion was confirmed directly by the team.
 // Dates reflect recorded project activity, not the website deployment date.
 // PMGT-16: created and assigned to all six members on October 29; In Progress.
 // PMGT-5: changed from In Progress to Done on October 29.
 export const projectUpdates: ProjectUpdate[] = [
+  {
+    id: "subsystem-analysis-recap",
+    date: "2026-12-13",
+    title: "Subsystem analysis progress",
+    category: "Engineering",
+    summary:
+      "The team has completed its individual subsystem analyses, covering the mechanical, hardware, and software portions of Eagle Eye.",
+    image: "concept",
+    paragraphs: [
+      "Each team member has completed their individual subsystem analysis. Together, the analyses provide the engineering foundation for the optical tracking payload and its integration with the aircraft.",
+      "The work considers performance, physical constraints, cost, and component choices. These findings support the team's design decisions and provide material for documenting calculations, diagrams, simulations, and validation approaches.",
+    ],
+  },
+  {
+    id: "hardware-recovery-recap",
+    date: "2026-12-13",
+    title: "Hardware recovery progress",
+    category: "Hardware",
+    summary:
+      "The component-recovery task for the previous build is complete, with the camera identified as the highest-priority item in the recovery effort.",
+    image: "engineering",
+    paragraphs: [
+      "The team completed the task to locate components from the previous year's disassembled system. The camera was identified as the priority component for this recovery work.",
+      "Closing this task addresses a hardware-recovery item in the project plan. The completed subsystem analyses and recorded recovery work form part of the team's documented progress on Eagle Eye.",
+    ],
+  },
   {
     id: "phase-two-presentation",
     date: "2026-10-29",
