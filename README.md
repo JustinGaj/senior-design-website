@@ -18,7 +18,7 @@ On PowerShell, `Copy-Item .env.example .env.local` also works. Administrator cre
 
 ## Project updates
 
-The Overview shows two short summaries and Updates lists the full project log. Both read new published posts from `GET /api/updates`. New posts have permanent `/updates/POST_ID` URLs. Temporary December 13 progress recaps and the original October entries are maintained in `app/data/project-updates.ts`. Recap dates reflect the editorial update, while the original entries retain the recorded activity dates. The feed sorts database posts and local entries by date so recent progress appears first.
+The Overview shows two short summaries and Updates lists the full project log. Both read new published posts from `GET /api/updates`. New posts have permanent `/updates/POST_ID` URLs. Manually verified Plane progress posts and the original October entries are maintained in `app/data/project-updates.ts`. Posts dated November 15, November 29, and December 13 cover successive 14-day reporting periods, with task status checked on December 13. Source comments distinguish completion records, task creation, ongoing work, and pending decisions. The feed sorts database posts and local entries by date so recent progress appears first.
 
 Posts, original generations, revisions, evidence, and administrator accounts persist in SQLite. There are no placeholder posts or default passwords. Retries never overwrite an existing reporting period or a team's edits.
 
